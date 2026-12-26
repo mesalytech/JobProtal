@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jobportal.pages.dev/sitemap.xml
